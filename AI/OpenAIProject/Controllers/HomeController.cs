@@ -17,13 +17,6 @@ namespace OpenAIProject.Controllers
         public IActionResult GetWelcome(string apiKey, string message)
         {
 
-            // ChatClient client = new(model: "gpt-4o-mini", apiKey: "CnCoIq3rg1lUaHGR63okR8JZWiBafDuzXPAc4sbgmXU7AH66V9yIJQQJ99BHAC4f1cMXJ3w3AAABACOG2k1Y");
-
-            // ChatCompletion completion = client.CompleteChat("Say 'this is a test.'");
-
-            // Console.WriteLine($"[ASSISTANT]: {completion.Content[0].Text}");
-            // var output = $"[ASSISTANT]: {completion.Content[0].Text}";
-            // return Ok(output);
             // key vault
             var kvUri = "";
 

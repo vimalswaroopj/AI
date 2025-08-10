@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "yGtIwgkj0u0=",
+  "dgSpecHash": "nXKD5N3zT+0=",
   "success": true,
-  "projectFilePath": "/Users/vinny/Desktop/AI/OpenAIProject/OpenAIProject.csproj",
+  "projectFilePath": "/Users/vinny/Desktop/AI/AI/OpenAIProject/OpenAIProject.csproj",
   "expectedPackageFiles": [
     "/Users/vinny/.nuget/packages/azure.ai.openai/2.1.0/azure.ai.openai.2.1.0.nupkg.sha512",
     "/Users/vinny/.nuget/packages/azure.core/1.47.1/azure.core.1.47.1.nupkg.sha512",

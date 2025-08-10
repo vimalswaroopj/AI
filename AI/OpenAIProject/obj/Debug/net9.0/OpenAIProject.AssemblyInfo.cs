@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OpenAIProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4d94603978762e05c6f76d86e807ada844311e9d")]
 [assembly: System.Reflection.AssemblyProductAttribute("OpenAIProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OpenAIProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

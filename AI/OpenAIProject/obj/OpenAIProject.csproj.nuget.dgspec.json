@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/vinny/Desktop/AI/OpenAIProject/OpenAIProject.csproj": {}
+    "/Users/vinny/Desktop/AI/AI/OpenAIProject/OpenAIProject.csproj": {}
   },
   "projects": {
-    "/Users/vinny/Desktop/AI/OpenAIProject/OpenAIProject.csproj": {
+    "/Users/vinny/Desktop/AI/AI/OpenAIProject/OpenAIProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/vinny/Desktop/AI/OpenAIProject/OpenAIProject.csproj",
+        "projectUniqueName": "/Users/vinny/Desktop/AI/AI/OpenAIProject/OpenAIProject.csproj",
         "projectName": "OpenAIProject",
-        "projectPath": "/Users/vinny/Desktop/AI/OpenAIProject/OpenAIProject.csproj",
+        "projectPath": "/Users/vinny/Desktop/AI/AI/OpenAIProject/OpenAIProject.csproj",
         "packagesPath": "/Users/vinny/.nuget/packages/",
-        "outputPath": "/Users/vinny/Desktop/AI/OpenAIProject/obj/",
+        "outputPath": "/Users/vinny/Desktop/AI/AI/OpenAIProject/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/vinny/.nuget/NuGet/NuGet.Config"
